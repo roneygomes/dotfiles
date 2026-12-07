@@ -1,4 +1,5 @@
 {
+  "autoMemoryEnabled" : false,
   "agentPushNotifEnabled" : true,
   "editorMode" : "vim",
   "hooks" : {

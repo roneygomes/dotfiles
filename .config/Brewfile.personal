@@ -4,6 +4,7 @@
 tap "d12frosted/emacs-plus", trusted: true
 tap "steipete/tap"
 tap "hashicorp/tap", trusted: true
+tap "dicklesworthstone/tap"
 
 brew "stow"
 brew "fzf"
@@ -26,6 +27,8 @@ brew "python@3.12"
 brew "python@3.14"
 brew "steipete/tap/remindctl", trusted: true
 brew "bitwarden-cli"
+brew "dicklesworthstone/tap/cass"
+brew "dicklesworthstone/tap/cm"
 
 # vterm terminal (libvterm + cmake are needed to build its native module)
 brew "libvterm"
