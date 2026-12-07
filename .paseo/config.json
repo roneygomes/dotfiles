@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "daemon": {
+    "listen": "127.0.0.1:6767",
+    "hostnames": [
+      "greystar",
+      ".caracara-altered.ts.net"
+    ],
+    "mcp": {
+      "injectIntoAgents": true
+    },
+    "browserTools": {
+      "enabled": true
+    },
+    "terminalProfiles": [
+      {
+        "id": "claude",
+        "name": "Claude Code",
+        "command": "claude",
+        "args": [
+          "{{{prompt}}}"
+        ],
+        "icon": "claude"
+      }
+    ],
+    "cors": {
+      "allowedOrigins": [
+        "https://app.paseo.sh"
+      ]
+    },
+    "relay": {
+      "enabled": false
+    }
+  },
+  "app": {
+    "baseUrl": "https://app.paseo.sh"
+  },
+  "pluginsEnabled": true,
+  "agents": {
+    "providers": {
+      "codex": {
+        "enabled": false
+      },
+      "copilot": {
+        "enabled": false
+      },
+      "muse": {
+        "enabled": false
+      },
+      "antigravity": {
+        "enabled": false
+      },
+      "pi": {
+        "enabled": false
+      },
+      "opencode": {
+        "enabled": false
+      }
+    },
+    "resumeOnStartup": true,
+    "metadataGeneration": {
+      "providers": [
+        {
+          "provider": "claude",
+          "model": "claude-sonnet-5-5"
+        }
+      ]
+    },
+    "skills": {
+      "selection": {
+        "mode": "all"
+      }
+    }
+  },
+  "features": {
+    "dictation": {
+      "stt": {
+        "provider": "local",
+        "model": "parakeet-tdt-0.6b-v2-int8"
+      }
+    },
+    "voiceMode": {
+      "enabled": true
+    }
+  }
+}

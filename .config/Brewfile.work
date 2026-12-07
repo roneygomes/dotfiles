@@ -3,17 +3,21 @@
 
 tap "hashicorp/tap"
 tap "hex-inc/hex-cli"
-tap "d12frosted/emacs-plus", trusted: true
+tap "dicklesworthstone/tap"
+
+brew "hashicorp/tap/terraform", trusted: true
+brew "hex-inc/hex-cli/hex", trusted: true
+brew "dicklesworthstone/tap/cass"
 
 brew "stow"
 brew "fzf"
 brew "gh"
+
 brew "docker-compose"
 brew "docker-buildx"
+
 brew "libpq"
 brew "jwt-cli"
-brew "hashicorp/tap/terraform", trusted: true
-brew "hex-inc/hex-cli/hex", trusted: true
 brew "ffmpeg"
 brew "poppler"
 brew "pipx"
@@ -29,13 +33,13 @@ brew "python@3.12"
 
 cask "bitwarden", trusted: true
 cask "slack", trusted: true
-cask "emacs-plus-app", trusted: true
+cask "ruittenb/tap/spaceman", trusted: true
+cask "alt-tab"
 
 cask "gcloud-cli"
 cask "claude-code@latest"
-
+cask "ghostty"
 cask "orbstack"
-cask "iterm2"
 
 cask "font-jetbrains-mono"
 cask "font-jetbrains-mono-nerd-font"

@@ -4,7 +4,9 @@
 tap "d12frosted/emacs-plus", trusted: true
 tap "steipete/tap"
 tap "hashicorp/tap"
+tap "dicklesworthstone/tap"
 
+brew "dicklesworthstone/tap/cass"
 brew "stow"
 brew "fzf"
 brew "gh"

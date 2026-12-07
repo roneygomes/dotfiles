@@ -5,3 +5,6 @@
 **/.claude/settings.local.json
 
 **/.claude/.cc-writes/
+
+# repowise local index
+.repowise/
